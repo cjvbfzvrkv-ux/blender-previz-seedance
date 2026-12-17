@@ -1,0 +1,140 @@
+{
+  "name": "motorbike_street",
+  "fps": 24,
+  "duration": 6,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "engine": "workbench",
+  "environment": {
+    "preset": "street",
+    "length": 180,
+    "sky_color": [
+      0.66,
+      0.74,
+      0.86
+    ]
+  },
+  "actors": [
+    {
+      "id": "rider",
+      "type": "motorbike",
+      "color": [
+        0.9,
+        0.25,
+        0.08
+      ],
+      "rider_color": [
+        0.1,
+        0.1,
+        0.12
+      ],
+      "path": [
+        {
+          "t": 0,
+          "pos": [
+            -1.5,
+            -40,
+            0
+          ]
+        },
+        {
+          "t": 3,
+          "pos": [
+            -2.0,
+            -10,
+            0
+          ]
+        },
+        {
+          "t": 6,
+          "pos": [
+            1.5,
+            22,
+            0
+          ],
+          "ease": "linear"
+        }
+      ]
+    },
+    {
+      "id": "pedestrian",
+      "type": "humanoid",
+      "color": [
+        0.2,
+        0.45,
+        0.85
+      ],
+      "path": [
+        {
+          "t": 0,
+          "pos": [
+            6.0,
+            -14,
+            0.15
+          ]
+        },
+        {
+          "t": 6,
+          "pos": [
+            6.0,
+            -6,
+            0.15
+          ]
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "mode": "follow",
+    "target": "rider",
+    "offset": [
+      2.2,
+      -4.5,
+      0.4
+    ],
+    "offset_end": [
+      4.5,
+      0.5,
+      0.9
+    ],
+    "relative": true,
+    "lens": 28,
+    "shake": 0.03
+  },
+  "beats": [
+    {
+      "t": [
+        0,
+        3
+      ],
+      "text": "The rider accelerates down the city street, camera low and close behind the rear wheel."
+    },
+    {
+      "t": [
+        3,
+        6
+      ],
+      "text": "The camera swings around to the side as the bike drifts right and passes a pedestrian on the sidewalk."
+    }
+  ],
+  "seedance": {
+    "summary": "A rider on an orange sport bike speeds down a city street in one continuous shot.",
+    "characters": [
+      {
+        "name": "the rider",
+        "image": "rider.png",
+        "actor": "rider",
+        "note": "black riding jacket and helmet on an orange naked sport bike"
+      }
+    ],
+    "location": {
+      "image": "street.png",
+      "note": "a European city street in late afternoon"
+    },
+    "style": "photoreal, handheld action-film look, natural late-afternoon light, shallow depth of field",
+    "audio": "engine roar rising, tyres on asphalt, city ambience",
+    "avoid": "blocky shapes, flat untextured surfaces, on-screen text"
+  }
+}

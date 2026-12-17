@@ -1,0 +1,118 @@
+{
+  "name": "walk_and_talk_orbit",
+  "fps": 24,
+  "duration": 8,
+  "resolution": [
+    1080,
+    1920
+  ],
+  "engine": "workbench",
+  "environment": {
+    "preset": "field",
+    "trees": 40
+  },
+  "actors": [
+    {
+      "id": "hero",
+      "type": "humanoid",
+      "color": [
+        0.85,
+        0.2,
+        0.15
+      ],
+      "path": [
+        {
+          "t": 0,
+          "pos": [
+            -0.6,
+            -4,
+            0
+          ]
+        },
+        {
+          "t": 8,
+          "pos": [
+            -0.6,
+            4,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "id": "friend",
+      "type": "humanoid",
+      "color": [
+        0.95,
+        0.75,
+        0.1
+      ],
+      "path": [
+        {
+          "t": 0,
+          "pos": [
+            0.6,
+            -4,
+            0
+          ]
+        },
+        {
+          "t": 8,
+          "pos": [
+            0.6,
+            4,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "camera": {
+    "mode": "orbit",
+    "target": "hero",
+    "radius": 5,
+    "height": 0.2,
+    "start_deg": -35,
+    "end_deg": -165,
+    "lens": 35,
+    "ease": "in_out"
+  },
+  "beats": [
+    {
+      "t": [
+        0,
+        4
+      ],
+      "text": "Two friends walk side by side through a meadow, seen from behind and to the left."
+    },
+    {
+      "t": [
+        4,
+        8
+      ],
+      "text": "The camera arcs round to the front as they laugh and keep walking."
+    }
+  ],
+  "seedance": {
+    "summary": "Two friends walk and talk through a meadow at golden hour in one continuous shot.",
+    "characters": [
+      {
+        "name": "the hero",
+        "image": "hero.png",
+        "actor": "hero",
+        "note": "the person on the left"
+      },
+      {
+        "name": "the friend",
+        "image": "friend.png",
+        "actor": "friend",
+        "note": "the person on the right"
+      }
+    ],
+    "location": {
+      "image": "meadow.png"
+    },
+    "style": "warm golden-hour film look, soft backlight",
+    "audio": "light breeze, footsteps on grass, distant birds"
+  }
+}
